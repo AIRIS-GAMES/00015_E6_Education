@@ -1,0 +1,19 @@
+{
+  "name": "e6sugoroku",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync ios",
+    "open": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@fontsource/m-plus-rounded-1c": "^5.0.0",
+    "three": "0.128.0"
+  }
+}

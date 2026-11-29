@@ -1,0 +1,11 @@
+{
+  "appId": "com.airisgames.e6sugoroku",
+  "appName": "感情人生すごろく",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "backgroundColor": "#fff4f8",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}
